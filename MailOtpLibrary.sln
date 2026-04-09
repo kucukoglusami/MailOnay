@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MailOtpLibrary", "MailOtpLibrary\MailOtpLibrary.csproj", "{12509090-4E19-48EC-A435-D30371F427CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MailOtpTest", "MailOtpTest\MailOtpTest.csproj", "{D3942E1A-EEC3-4DAA-8D9B-51A06E804181}"
+	ProjectSection(ProjectDependencies) = postProject
+		{12509090-4E19-48EC-A435-D30371F427CE} = {12509090-4E19-48EC-A435-D30371F427CE}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12509090-4E19-48EC-A435-D30371F427CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12509090-4E19-48EC-A435-D30371F427CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12509090-4E19-48EC-A435-D30371F427CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12509090-4E19-48EC-A435-D30371F427CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3942E1A-EEC3-4DAA-8D9B-51A06E804181}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3942E1A-EEC3-4DAA-8D9B-51A06E804181}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3942E1A-EEC3-4DAA-8D9B-51A06E804181}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3942E1A-EEC3-4DAA-8D9B-51A06E804181}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F017EAB-2F3F-45C0-80F8-00C9EE65422D}
+	EndGlobalSection
+EndGlobal
